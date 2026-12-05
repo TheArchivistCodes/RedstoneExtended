@@ -1,4 +1,4 @@
-package thearchivist.mods.redstoneextended.block;
+package thearchivist.mods.redstoneextended.registries;
 
 import static net.blay09.mods.balm.api.block.BalmBlocks.blockProperties;
 import static thearchivist.mods.redstoneextended.RedstoneExtended.id;
@@ -6,6 +6,7 @@ import static thearchivist.mods.redstoneextended.RedstoneExtended.id;
 import net.blay09.mods.balm.api.block.BalmBlocks;
 import net.blay09.mods.balm.api.item.BalmItems;
 import net.minecraft.world.level.block.Block;
+import thearchivist.mods.redstoneextended.block.ClockCircuitBlock;
 
 public class REBlocks {
 

@@ -8,6 +8,7 @@ import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockState;
 import thearchivist.mods.redstoneextended.RedstoneExtended;
 import thearchivist.mods.redstoneextended.block.ClockCircuitBlock;
+import thearchivist.mods.redstoneextended.registries.REBlockEntities;
 
 public class ClockCircuitBlockEntity extends BlockEntity {
     public int onSetting = 1;

@@ -7,7 +7,7 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.level.block.Block;
-import thearchivist.mods.redstoneextended.block.REBlocks;
+import thearchivist.mods.redstoneextended.registries.REBlocks;
 import thearchivist.mods.redstoneextended.tag.REBlockTags;
 
 import java.util.concurrent.CompletableFuture;

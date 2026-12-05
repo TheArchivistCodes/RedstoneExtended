@@ -19,7 +19,7 @@ import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.BooleanProperty;
 import net.minecraft.world.level.block.state.properties.DirectionProperty;
 import thearchivist.mods.redstoneextended.block.entity.ClockCircuitBlockEntity;
-import thearchivist.mods.redstoneextended.block.entity.REBlockEntities;
+import thearchivist.mods.redstoneextended.registries.REBlockEntities;
 
 public class ClockCircuitBlock extends BaseEntityBlock {
     public static final DirectionProperty FACING = DirectionalBlock.FACING;

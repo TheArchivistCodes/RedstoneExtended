@@ -6,8 +6,8 @@ import com.mojang.logging.LogUtils;
 
 import net.blay09.mods.balm.api.Balm;
 import net.minecraft.resources.ResourceLocation;
-import thearchivist.mods.redstoneextended.block.REBlocks;
-import thearchivist.mods.redstoneextended.block.entity.REBlockEntities;
+import thearchivist.mods.redstoneextended.registries.REBlockEntities;
+import thearchivist.mods.redstoneextended.registries.REBlocks;
 
 public class RedstoneExtended {
 

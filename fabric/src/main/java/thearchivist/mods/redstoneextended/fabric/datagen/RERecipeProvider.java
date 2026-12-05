@@ -6,8 +6,8 @@ import net.minecraft.data.recipes.FinishedRecipe;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.world.item.Items;
 import thearchivist.mods.redstoneextended.RedstoneExtended;
-import thearchivist.mods.redstoneextended.block.REBlocks;
-import thearchivist.mods.redstoneextended.item.REItems;
+import thearchivist.mods.redstoneextended.registries.REBlocks;
+import thearchivist.mods.redstoneextended.registries.REItems;
 
 import java.util.function.Consumer;
 

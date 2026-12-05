@@ -1,4 +1,4 @@
-package thearchivist.mods.redstoneextended.item;
+package thearchivist.mods.redstoneextended.registries;
 
 import net.blay09.mods.balm.api.DeferredObject;
 import net.blay09.mods.balm.api.item.BalmItems;

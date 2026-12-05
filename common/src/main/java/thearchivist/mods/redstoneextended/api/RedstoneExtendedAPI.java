@@ -9,7 +9,7 @@ public class RedstoneExtendedAPI {
 
     static {
         try {
-            __internalMethods = (InternalMethods) Class.forName("isaacutah1379.mods.redstoneextended.InternalMethodsImpl").getConstructor().newInstance();
+            __internalMethods = (InternalMethods) Class.forName("thearchivist.mods.redstoneextended.InternalMethodsImpl").getConstructor().newInstance();
         } catch (InstantiationException | IllegalAccessException | InvocationTargetException | NoSuchMethodException | ClassNotFoundException e) {
             throw new RuntimeException(e);
         }

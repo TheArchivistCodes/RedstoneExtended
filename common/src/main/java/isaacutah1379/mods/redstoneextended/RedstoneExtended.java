@@ -17,11 +17,11 @@ public class RedstoneExtended {
     public static final String MOD_ID = "redstoneextended";
 
     public static void initialize() {
-        RedstoneExtendedConfig.initialize();
-        RENetworking.initialize(Balm.getNetworking());
+        // RedstoneExtendedConfig.initialize();
+        // RENetworking.initialize(Balm.getNetworking());
         REBlocks.initialize(Balm.getBlocks());
         REBlockEntities.initialize(Balm.getBlockEntities());
-        REItems.initialize(Balm.getItems());
+        // REItems.initialize(Balm.getItems());
     }
 
     public static ResourceLocation id(String path) {

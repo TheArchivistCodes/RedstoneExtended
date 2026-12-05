@@ -1,6 +1,6 @@
 {
   "replace": false,
   "values": [
-    "redstoneextended:clock_circuit_block"
+    "redstoneextended:clock_circuit"
   ]
 }

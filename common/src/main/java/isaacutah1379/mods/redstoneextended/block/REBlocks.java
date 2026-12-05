@@ -1,11 +1,11 @@
 package isaacutah1379.mods.redstoneextended.block;
 
+import static isaacutah1379.mods.redstoneextended.RedstoneExtended.id;
+import static net.blay09.mods.balm.api.block.BalmBlocks.blockProperties;
+
 import net.blay09.mods.balm.api.block.BalmBlocks;
 import net.blay09.mods.balm.api.item.BalmItems;
 import net.minecraft.world.level.block.Block;
-
-import static net.blay09.mods.balm.api.block.BalmBlocks.blockProperties;
-import static isaacutah1379.mods.redstoneextended.RedstoneExtended.id;
 
 public class REBlocks {
 

@@ -1,14 +1,13 @@
 package isaacutah1379.mods.redstoneextended;
 
-import net.blay09.mods.balm.api.Balm;
-import net.minecraft.resources.ResourceLocation;
 import org.slf4j.Logger;
+
 import com.mojang.logging.LogUtils;
 
 import isaacutah1379.mods.redstoneextended.block.REBlocks;
 import isaacutah1379.mods.redstoneextended.block.entity.REBlockEntities;
-import isaacutah1379.mods.redstoneextended.item.REItems;
-import isaacutah1379.mods.redstoneextended.network.RENetworking;
+import net.blay09.mods.balm.api.Balm;
+import net.minecraft.resources.ResourceLocation;
 
 public class RedstoneExtended {
 

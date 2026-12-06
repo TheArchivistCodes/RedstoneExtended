@@ -8,6 +8,8 @@ import net.blay09.mods.balm.api.Balm;
 import net.minecraft.resources.ResourceLocation;
 import thearchivist.mods.redstoneextended.registries.REBlockEntities;
 import thearchivist.mods.redstoneextended.registries.REBlocks;
+import thearchivist.mods.redstoneextended.registries.REMenuScreens;
+import thearchivist.mods.redstoneextended.registries.REMenuTypes;
 
 public class RedstoneExtended {
 
@@ -21,6 +23,7 @@ public class RedstoneExtended {
         REBlocks.initialize(Balm.getBlocks());
         REBlockEntities.initialize(Balm.getBlockEntities());
         // REItems.initialize(Balm.getItems());
+        REMenuTypes.initialize(Balm.getMenus());
     }
 
     public static ResourceLocation id(String path) {

@@ -8,7 +8,7 @@ public class REDataGenerator implements DataGeneratorEntrypoint {
     public void onInitializeDataGenerator(FabricDataGenerator fabricDataGenerator) {
         FabricDataGenerator.Pack pack = fabricDataGenerator.createPack();
         pack.addProvider(REBlockTagProvider::new);
-        pack.addProvider(REItemTagProvider::new);
+        // pack.addProvider(REItemTagProvider::new);
         pack.addProvider(REBlockLootTableProvider::new);
         pack.addProvider(RERecipeProvider::new);
         pack.addProvider(REEnglishLangProvider::new);

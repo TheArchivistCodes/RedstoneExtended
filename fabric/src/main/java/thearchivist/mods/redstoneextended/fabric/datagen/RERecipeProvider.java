@@ -30,11 +30,11 @@ public class RERecipeProvider extends FabricRecipeProvider {
                 .unlockedBy("has_diamond", has(Items.DIAMOND))
                 .save(exporter);
 
-        shapeless(RecipeCategory.DECORATIONS, REItems.yourItem)
-                .requires(Items.DIAMOND)
-                .requires(Items.BONE_MEAL)
-                .unlockedBy("has_bone_meal", has(Items.BONE_MEAL))
-                .save(exporter);
+        // shapeless(RecipeCategory.DECORATIONS, REItems.yourItem)
+        //         .requires(Items.DIAMOND)
+        //         .requires(Items.BONE_MEAL)
+        //         .unlockedBy("has_bone_meal", has(Items.BONE_MEAL))
+        //         .save(exporter);
     }
 
     @Override

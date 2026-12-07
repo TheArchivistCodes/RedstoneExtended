@@ -1,11 +1,11 @@
 package thearchivist.mods.redstoneextended.client;
 
 import net.blay09.mods.balm.api.client.BalmClient;
-import thearchivist.mods.redstoneextended.registries.REMenuScreens;
+import thearchivist.mods.redstoneextended.registries.REScreens;
 
 public class RedstoneExtendedClient {
     public static void initialize() {
         // REKeyMappings.initialize();
-        REMenuScreens.initialize(BalmClient.getScreens());
+        REScreens.initialize(BalmClient.getScreens());
     }
 }

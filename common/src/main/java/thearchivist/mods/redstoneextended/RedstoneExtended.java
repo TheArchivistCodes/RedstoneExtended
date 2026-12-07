@@ -8,7 +8,7 @@ import net.blay09.mods.balm.api.Balm;
 import net.minecraft.resources.ResourceLocation;
 import thearchivist.mods.redstoneextended.registries.REBlockEntities;
 import thearchivist.mods.redstoneextended.registries.REBlocks;
-import thearchivist.mods.redstoneextended.registries.REMenuScreens;
+import thearchivist.mods.redstoneextended.registries.REScreens;
 import thearchivist.mods.redstoneextended.registries.REMenuTypes;
 
 public class RedstoneExtended {

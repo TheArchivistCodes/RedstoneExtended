@@ -11,6 +11,6 @@ public class REMenuTypes {
     public static DeferredObject<MenuType<ClockCircuitMenu>> clockCircuitMenu;
 
     public static void initialize(BalmMenus menus) {
-        menus.registerMenu(id("clock_circuit"), (syncId, inventory, buf) -> new ClockCircuitMenu(syncId, inventory, buf));
+        menus.registerMenu(id("clock_circuit"), (syncId, inventory, buf) -> new ClockCircuitMenu(syncId, inventory, buf.readBlockPos()));
     }
 }

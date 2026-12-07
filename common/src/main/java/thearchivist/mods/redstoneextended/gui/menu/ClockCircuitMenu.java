@@ -17,12 +17,11 @@ public class ClockCircuitMenu extends AbstractContainerMenu {
     public final ClockCircuitBlockEntity blockEntity;
     private final Level level;
 
-    public ClockCircuitMenu(int syncId, Inventory inventory, FriendlyByteBuf buf) {
+    public ClockCircuitMenu(int syncId, Inventory inventory, BlockPos blockEntityPos) {
         super(REMenuTypes.clockCircuitMenu.get(), syncId);
 
         this.level = inventory.player.level();
 
-        BlockPos blockEntityPos = buf.readBlockPos();
         BlockEntity entityAtPos = level.getBlockEntity(blockEntityPos);
         this.blockEntity = (entityAtPos instanceof ClockCircuitBlockEntity) ? (ClockCircuitBlockEntity) entityAtPos : null;
     }

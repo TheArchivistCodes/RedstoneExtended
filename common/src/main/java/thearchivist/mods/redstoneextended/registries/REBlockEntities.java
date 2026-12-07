@@ -11,6 +11,6 @@ public class REBlockEntities {
     public static DeferredObject<BlockEntityType<ClockCircuitBlockEntity>> clockCircuitBlockEntity;
 
     public static void initialize(BalmBlockEntities blockEntities) {
-        clockCircuitBlockEntity = blockEntities.registerBlockEntity(RedstoneExtended.id("clock_circuit_block"), ClockCircuitBlockEntity::new, () -> new Block[]{REBlocks.clockCircuitBlock});
+        clockCircuitBlockEntity = blockEntities.registerBlockEntity(RedstoneExtended.id("clock_circuit"), ClockCircuitBlockEntity::new, () -> new Block[]{REBlocks.clockCircuitBlock});
     }
 }

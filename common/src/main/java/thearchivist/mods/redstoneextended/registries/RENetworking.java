@@ -1,4 +1,4 @@
-package thearchivist.mods.redstoneextended.network;
+package thearchivist.mods.redstoneextended.registries;
 
 import static thearchivist.mods.redstoneextended.RedstoneExtended.id;
 

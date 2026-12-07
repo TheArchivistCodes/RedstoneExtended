@@ -43,4 +43,7 @@ public class ClockCircuitMenu extends AbstractContainerMenu {
         return true;
     }
 
+    public ClockCircuitBlockEntity getBlockEntity() {
+        return this.blockEntity;
+    }
 }

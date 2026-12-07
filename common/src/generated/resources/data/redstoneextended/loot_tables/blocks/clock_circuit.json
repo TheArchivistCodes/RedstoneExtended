@@ -11,7 +11,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "redstoneextended:clock_circuit_block"
+          "name": "redstoneextended:clock_circuit"
         }
       ],
       "rolls": 1.0
